@@ -1,0 +1,17 @@
+train: ../css-data/train/images
+val: ../css-data/valid/images
+test: ../css-data/test/images
+
+nc: 10
+names: [
+  "Hardhat",
+  "Mask",
+  "NO-Hardhat",
+  "NO-Mask",
+  "NO-Safety Vest",
+  "Person",
+  "Safety Cone",
+  "Safety Vest",
+  "machinery",
+  "vehicle"
+]
